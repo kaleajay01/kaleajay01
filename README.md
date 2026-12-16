@@ -133,14 +133,6 @@ The platform allows:
 
 ---
 
-# 🔥 GitHub Streak
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=kaleajay01&theme=highcontrast&border_radius=5.4" alt="GitHub Streak"/>
-</p>
-
----
-
 # 🎯 Career Goal
 
 To become a skilled **software and web developer** who designs and builds responsive, user-friendly websites and applications, contributes to meaningful projects, solves real-world problems, and continuously learns new technologies.
