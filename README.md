@@ -7,6 +7,7 @@ Welcome to my GitHub profile! This is a space where I showcase **who I am, what 
 ## 👨‍🎓 About Me
 
 🎓 **MCA Pursuing** at **Dr. Babasaheb Ambedkar Marathwada University, Chhatrapati Sambhajinagar**
+
 🎓 **BCA Graduate** from **Deogiri College, Chh. Sambhajinagar**
 
 🔭 I am passionate about **web development and programming**. I enjoy building practical projects and solving real-world problems through technology.
